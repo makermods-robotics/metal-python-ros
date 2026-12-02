@@ -2,6 +2,8 @@
 
 Python SDK and ROS 2 Humble driver stack for the MakerMods Metal arm.
 
+[Metal Arm](https://www.makermods.ai/metal-arm) · [Buy Metal Arm](https://www.makermods.ai/metal-arm-buy) · [ROS 2 build instructions](#build-the-ros-2-workspace) · [MakerMods Lab](https://github.com/makermods-robotics/makermodslab) · [Discord](https://discord.gg/HpXj3ynhhF)
+
 This branch targets Ubuntu 22.04 and ROS 2 Humble. The upstream package and binary identifiers still use `metal_*` names for compatibility with the bundled native SDK, but user-facing documentation refers to the robot as the Metal arm.
 
 The original Chinese README from the imported upstream branch is preserved as `README.zh-CN.md`.
